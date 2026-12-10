@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade · CheckList</title>
+  <meta name="description" content="Política de Privacidade do aplicativo CheckList (100% offline e privado) desenvolvido por Dione Nascimento." />
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --border: #E7E5E0;
+      --text: #1A1918;
+      --muted: #6E6A65;
+      --subtle: #F3F1EC;
+      --accent: #5E826B;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121211;
+        --surface: #1B1B19;
+        --border: #2C2B28;
+        --text: #F2F0EC;
+        --muted: #9A958E;
+        --subtle: #242320;
+        --accent: #7B9E87;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background-color: var(--accent);
+      color: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+
+    .brand-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 2px 0 0;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--surface);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--subtle);
+      border: 1px solid var(--border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0 0 18px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      letter-spacing: -0.01em;
+      margin: 0 0 10px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    p:last-child, ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--subtle);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <div>
+          <p class="brand-title">CheckList</p>
+          <p class="brand-sub" id="brandSub">Política de Privacidade</p>
+        </div>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Idioma / Language">
+        <button id="btnPt" type="button" class="lang-btn active">Português (BR)</button>
+        <button id="btnEn" type="button" class="lang-btn">English</button>
+      </div>
+    </header>
+
+    <!-- PORTUGUÊS (BR) -->
+    <main id="contentPt">
+      <div class="card">
+        <span class="pill">100% offline · Sem coleta de dados</span>
+        <h1>Política de Privacidade — CheckList</h1>
+        <p class="meta">
+          <strong>Desenvolvedor:</strong> Dione Nascimento &nbsp;·&nbsp;
+          <strong>Pacote Android:</strong> <code>app.checklist.habits</code> &nbsp;·&nbsp;
+          <strong>Última atualização:</strong> Dezembro de 2026
+        </p>
+        <p>
+          O aplicativo <strong>CheckList</strong> foi desenvolvido por <strong>Dione Nascimento</strong> com foco absoluto em privacidade e simplicidade. O aplicativo funciona <strong>100% offline</strong>, não exige criação de conta, não exibe anúncios, não utiliza ferramentas de rastreamento ou análise de terceiros e não coleta, armazena nem transmite dados pessoais para servidores externos.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>1. Coleta e uso de dados</h2>
+        <p>
+          O <strong>CheckList</strong> <strong>não coleta</strong> nenhuma informação pessoal identificável, dados de localização, identificadores de dispositivo, dados de uso, diagnósticos ou telemetria.
+        </p>
+        <p>
+          Todas as informações cadastradas por você no aplicativo — como nomes de hábitos, metas, frequências, registros diários de conclusão, preferências de tema e horários de lembretes — permanecem armazenadas <strong>exclusivamente no banco de dados local (SQLite) do seu próprio dispositivo</strong>.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Compartilhamento de dados com terceiros</h2>
+        <p>
+          Como nenhum dado é coletado ou enviado pela internet, <strong>nenhum dado é compartilhado com terceiros, parceiros comerciais ou servidores remotos</strong>. O aplicativo sequer solicita a permissão <code>android.permission.INTERNET</code> no Android.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>3. Permissões e recursos locais utilizados</h2>
+        <ul>
+          <li><strong>Notificações locais (<code>POST_NOTIFICATIONS</code> e <code>RECEIVE_BOOT_COMPLETED</code>):</strong> usadas exclusivamente para exibir lembretes diários configurados voluntariamente por você para os seus hábitos, mesmo após reiniciar o aparelho. A permissão só é solicitada quando você ativa um lembrete.</li>
+          <li><strong>Backup e restauração em JSON (Storage Access Framework):</strong> quando você escolhe exportar ou importar um backup, o arquivo JSON é salvo ou lido diretamente no local escolhido por você no sistema de arquivos do aparelho.</li>
+          <li><strong>Compartilhamento de resumo em imagem (<code>FileProvider</code>):</strong> quando você toca explicitamente em compartilhar um card de desempenho, o aplicativo gera uma imagem PNG localmente no cache do aparelho e abre a folha nativa de compartilhamento do Android para que você escolha o aplicativo de destino.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Retenção e exclusão de dados</h2>
+        <p>
+          Você tem controle total sobre os seus dados a qualquer momento: pode editar, arquivar ou excluir definitivamente qualquer hábito e seu histórico dentro do aplicativo. Ao desinstalar o <strong>CheckList</strong> do seu aparelho Android, todos os dados locais armazenados pelo aplicativo são removidos permanentemente pelo sistema operacional.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>5. Privacidade de crianças</h2>
+        <p>
+          O aplicativo não coleta dados pessoais de nenhum usuário, incluindo crianças menores de 13 anos, operando integralmente de forma local no dispositivo.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>6. Alterações nesta Política de Privacidade</h2>
+        <p>
+          Esta Política de Privacidade pode ser atualizada caso novos recursos sejam adicionados ao aplicativo. Qualquer alteração será publicada nesta mesma página com a respectiva data de atualização.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>7. Contato</h2>
+        <p>
+          Em caso de dúvidas, sugestões ou solicitações relacionadas à privacidade do aplicativo <strong>CheckList</strong>, entre em contato com o desenvolvedor:
+        </p>
+        <p>
+          <strong>Dione Nascimento</strong><br />
+          E-mail: <a href="mailto:contatoportaldosdados@gmail.com">contatoportaldosdados@gmail.com</a>
+        </p>
+      </div>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="contentEn" class="hidden" lang="en">
+      <div class="card">
+        <span class="pill">100% offline · No data collection</span>
+        <h1>Privacy Policy — CheckList</h1>
+        <p class="meta">
+          <strong>Developer:</strong> Dione Nascimento &nbsp;·&nbsp;
+          <strong>Android Package:</strong> <code>app.checklist.habits</code> &nbsp;·&nbsp;
+          <strong>Last updated:</strong> December 2026
+        </p>
+        <p>
+          <strong>CheckList</strong> is developed by <strong>Dione Nascimento</strong> with a strict focus on privacy and simplicity. The app works <strong>100% offline</strong>, requires no account, displays no ads, uses no third-party analytics or tracking SDKs, and does not collect, store, or transmit personal data to external servers.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>1. Data Collection and Use</h2>
+        <p>
+          <strong>CheckList</strong> does <strong>not</strong> collect any personally identifiable information, location data, device identifiers, usage analytics, diagnostics, or telemetry.
+        </p>
+        <p>
+          All information you enter in the app — including habit names, targets, schedules, completion logs, theme preferences, and reminder times — is stored <strong>exclusively in the local SQLite database on your own device</strong>.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Data Sharing with Third Parties</h2>
+        <p>
+          Because no data is collected or transmitted over the network, <strong>no data is shared with third parties, advertisers, or remote servers</strong>. The app does not even request the <code>android.permission.INTERNET</code> permission on Android.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>3. Local Permissions and Features</h2>
+        <ul>
+          <li><strong>Local notifications (<code>POST_NOTIFICATIONS</code> and <code>RECEIVE_BOOT_COMPLETED</code>):</strong> used solely to deliver habit reminders that you explicitly configure on your device, including rescheduling them after a device reboot. Permission is requested only when you enable a reminder.</li>
+          <li><strong>JSON backup and restore (Storage Access Framework):</strong> when you choose to export or import a backup, the JSON file is written to or read directly from the location you pick on your device.</li>
+          <li><strong>Summary image sharing (<code>FileProvider</code>):</strong> when you explicitly tap to share a performance summary card, the app renders a PNG locally in your device cache and opens Android's native share sheet so you can choose where to send it.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Data Retention and Deletion</h2>
+        <p>
+          You have full control over your data at all times: you can edit, archive, or permanently delete any habit and its history inside the app. Uninstalling <strong>CheckList</strong> from your Android device permanently deletes all locally stored app data.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>5. Children's Privacy</h2>
+        <p>
+          The app does not collect personal information from any user, including children under 13, and operates strictly locally on the device.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>
+          This Privacy Policy may be updated if new features are introduced. Any updates will be published on this page with the updated revision date.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>7. Contact</h2>
+        <p>
+          If you have any questions or requests regarding the privacy of <strong>CheckList</strong>, please contact the developer:
+        </p>
+        <p>
+          <strong>Dione Nascimento</strong><br />
+          Email: <a href="mailto:contatoportaldosdados@gmail.com">contatoportaldosdados@gmail.com</a>
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <span>CheckList · Dione Nascimento</span>
+      <span>100% offline · Android</span>
+    </footer>
+  </div>
+
+  <script>
+    const btnPt = document.getElementById('btnPt');
+    const btnEn = document.getElementById('btnEn');
+    const contentPt = document.getElementById('contentPt');
+    const contentEn = document.getElementById('contentEn');
+    const brandSub = document.getElementById('brandSub');
+
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      contentPt.classList.toggle('hidden', isEn);
+      contentEn.classList.toggle('hidden', !isEn);
+      btnPt.classList.toggle('active', !isEn);
+      btnEn.classList.toggle('active', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'pt-BR';
+      document.title = isEn ? 'Privacy Policy · CheckList' : 'Política de Privacidade · CheckList';
+      brandSub.textContent = isEn ? 'Privacy Policy' : 'Política de Privacidade';
+    }
+
+    btnPt.addEventListener('click', () => setLang('pt'));
+    btnEn.addEventListener('click', () => setLang('en'));
+
+    const params = new URLSearchParams(window.location.search);
+    const preferred = params.get('lang') || (navigator.language || '').toLowerCase();
+    if (preferred.startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
